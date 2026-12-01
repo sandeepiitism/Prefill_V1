@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A simulated control plane for LLM inference and KV-cache experiments.">
+<title>Prefill | Inference Studio</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+<aside>
+  <div class="brand"><div class="logo">◈</div><div>Prefill<small>INFERENCE STUDIO</small></div></div>
+  <div class="workspace"><span class="avatar">S</span><div>Sandbox<small>Demo workspace</small></div></div>
+  <nav aria-label="Workspace">
+    <p>WORKSPACE</p>
+    <button data-view="overview" aria-current="page"><span>▦</span>Overview</button>
+    <button data-view="stack"><span>▱</span>Serving stack</button>
+    <button data-view="models"><span>◇</span>Deployments</button>
+    <button data-view="cache"><span>▤</span>KV cache</button>
+    <p>EXPERIMENTS</p>
+    <button data-view="replay"><span>▷</span>Traffic replay</button>
+    <button data-view="requests"><span>≡</span>Request traces</button>
+  </nav>
+  <div class="sidebar-foot"><span class="dot"></span> Simulation mode<small>Browser-local workspace</small></div>
+</aside>
+<div class="main">
+<header><div>Workspace <span class="slash">/</span> <strong id="breadcrumb">Overview</strong></div><span class="mode"><span class="dot"></span> Simulated data</span></header>
+<main id="content"></main>
+</div>
+</div>
+<dialog id="detail"><form method="dialog"><button class="secondary close" aria-label="Close">×</button></form><div id="detail-body"></div></dialog>
+</body>
+</html>
+
